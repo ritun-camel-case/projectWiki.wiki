@@ -27,11 +27,32 @@ Zaradi obsežnosti in spreminjajočega se okolja, povezanega z izdelavo projekta
 * Drugo tveganje: Za gostovanje zaradi omejenih sredstev uporabljamo brezplačno gostovanje, ki pa ima le omejeno mesečno uporabo. V nasprotnem primeru storitev namreč ne moremo več zagotavljati uporabniku.
 * Tretje tveganje: Za gostovanje podatkovne baze zaradi omejenih sredstev uporabljamo brezplačno gostovanje, ki ima le omejene funkcionalnosti. V primeru  večjih potreb ali prometa storitve ne bi mogli več kakovostno zagotavljati, zaradi omejitev sistema.
 
+
 # 2. Opis projekta
 
-## 2.1 Potrebe uporabnikov
+# 2.1 Namen projekta
+Namen projekta ekipe camel_case je na čim boljši način pridobiti, analizirati in prikazati podatke o onesnaženosti zraka v Mariboru in njegovi širši okolici. Pridobljene podatke želimo povezati tudi z ostalimi javno dostopnimi podatki o vremenu, prometu, ter splošni onesnaženosti, ter prikazati njihove povezave in medsebojne učinke. Vse podatke želimo tudi jasno prikazati na uporabniku prijazni in uporabni spletni strani, ter jim tako izboljšati življenski standard.
 
-## 2.2 Predpostavke in odvisnosti
+## 2.2 Uporabniki in potrebe
+Uporabnike naših storitev lahko glede na njihovo vpletenost v projekt in njihove potrebe razdelimo v 3 skupine:
+* Razvijalce
+  * Razvijajo programe in implementirajo funkcionalnosti
+  * Skrbijo in vzdržujejo delovanje celotnega sistema, ter odrpavljajo napake
+  * Dostopajo do vseh funkcionalnosti vseh programov
+
+* Administratorje
+  * Vodijo informacije, ki se prikazujejo uporabnikom
+  * Dostopajo do naprednih funkcionalnosti kot so delo z generatorji podatkov in nastavitvami spletne strani
+
+* Zunanje uporabnike
+  * Uporabljajo spletne strani in storitve za osebne potrebe
+  * Dostopajo do vseh javno odprith predelov programov
+
+## 2.3 Predpostavke in odvisnosti
+Implementirani deli projekta so, kot opisano v točki 1.5, v veliki meri odvisni od zunajih dejavnikov, spletnih strani in možnosti gostovanja. Pri implementaciji in delovanju programov tako pričakujemo odvisnost od določenih funkcionalnosti.
+* Prva odvisnost od spletnih virov s katerih bomo črpali podatke
+* Druga odvisnot od orodja MongoDB Atlas, ki nam zatotavlja implementacijo podatkovne baze
+* Tretja odvisnost od orodja Heroku, ki nam zagotavlja gostovanje spletne strani
 
 # 3. System Features and Requirements
 
