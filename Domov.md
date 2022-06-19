@@ -9,7 +9,7 @@ Vsi deli dokumentacije so za lažjo berljivost in organiziranost razdeljeni po s
 * Dokumentacija izvedenih lastnosti
 
 # Avtorji projekta
-Luka Golčman - Vodja projekta, programer
-Jure Dolar - Programer
-Matija Šiško - Programer
-doc. dr. Niko Lukač - Mentor
+* Luka Golčman - Vodja projekta, programer
+* Jure Dolar - Programer
+* Matija Šiško - Programer
+* doc. dr. Niko Lukač - Mentor
