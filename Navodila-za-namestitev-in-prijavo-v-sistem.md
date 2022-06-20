@@ -98,10 +98,58 @@ Odpremo projekt s pomočjo IntelliJ. Pri tem smo pozorni, da uporabljamo `Java J
 
 V orodju lahko prav tako urejamo in popravljamo programa za pridobivanje in generacijo podatkov. Program za generacijo podatkov se imenuje `AirPollutionRandomGenerator.py`, program za pridobivanje podatkov pa `AirPollutionXMLScrapper.py`. Oba se nahajata v osnovni mapi `./`.
 
-## 3.3 Inštalacija programa na Heroku
+## 3.3 Instalacija programa na Heroku
 Spletno storitev moramo za dostop vseh uporabnikov vzpostaviti na spletni storitvi Heroku.
 
 Zahtevane predhodne inštalacije:
-* Programski jezik [Python](https://www.python.org/downloads/)
-* Programski jezik Java, orodje [JDK 15](https://www.oracle.com/java/technologies/javase/jdk15-archive-downloads.html)
-* Razvojno/izvajalno okolje [IntelliJ IDEA](https://www.jetbrains.com/idea/download/)
+* Orodje [Docker](https://www.docker.com/products/docker-desktop/)
+* Orodje [Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli#install-the-heroku-cli)
+* Dostop do portala [Heroku](https://id.heroku.com/login)
+
+Odpremo osnovni repozitorij spletnega vmesnika in sledimo navodilom spodaj. V kolikor repozitorija še nimamo, sledimo navodilom pod točko 3.1.
+
+Preverimo, da se v repozitoriju nahajata datoteki `Dockerfile` in `.dockerignore`. V kolikor jih nimamo, jih dodamo z spodnjo vsebino
+```
+### Dockerfile ###
+# syntax=docker/dockerfile:1
+FROM node:12.18.1
+WORKDIR /app
+COPY ["package.json", "package-lock.json*", "./"]
+RUN npm install
+COPY . .
+CMD [ "node", "server.js" ]
+```
+```
+### .dockerignore ###
+node_modules
+```
+Izdelamo nov repozitorij slike. Z ukazom lahko naknadno tudi posodobimo že zgrajen image, pri čemer docker znova naloži le 
+posodobitve v projektu.
+```
+docker build -t rit-un-camelcase-developer .
+```
+Preverimo pravilno vzpostavitev in testno zaženemo program.
+```
+docker images
+docker run -it -p 7001:3000 rit-un-camelcase
+```
+
+Nadaljujemo z dodajanjem ustvarjene slike na Heroku. 
+
+Najprej se prijavimo v heroku račun in v željen container.
+```
+heroku:login
+heroku container:login
+```
+Nato zgradimo sliko in jo naložimo v register, ter jo sprostimo na Heroku.
+```
+heroku container:push web --app rit-un-camelcase
+heroku container:release web --app rit-un-camelcase
+```
+
+Aplikacijo smo tako uspešno naložili na Heroku. Zaženemo jo lahko v brskalniku, ali z ukazom `heroku open`.
+```
+heroku open -a rit-un-camelcase
+```
+
+## 3.4 
