@@ -1,1 +1,1 @@
-[Nazaj](https://github.com/ritun-camel-case/projectWiki/wiki)
+[Domov](https://github.com/ritun-camel-case/projectWiki/wiki)
