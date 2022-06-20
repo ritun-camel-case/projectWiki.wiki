@@ -152,4 +152,19 @@ Aplikacijo smo tako uspešno naložili na Heroku. Zaženemo jo lahko v brskalnik
 heroku open -a rit-un-camelcase
 ```
 
-## 3.4 
+## 3.4 Zagon lastnega jezika
+Program je v napisan v programskem jeziku Kotlin, ter uporablja konzolo za svoje delovanje.
+
+Zahtevane predhodne inštalacije:
+* Programski jezik Java, orodje [JDK 15](https://www.oracle.com/java/technologies/javase/jdk15-archive-downloads.html)
+* Razvojno/izvajalno okolje [IntelliJ IDEA](https://www.jetbrains.com/idea/download/)
+* Orodje [GeoJSON.io](https://geojson.io/#map=2/20.0/0.0) oz. [GeoJSON.org](https://geojson.org/)
+
+Kloniramo projekt in se prestavimo v pravo mapo.
+```
+$ git clone https://github.com/ritun-camel-case/project
+$ cd []
+```
+Odpremo projekt s pomočjo IntelliJ. Pri tem smo pozorni, da uporabljamo `Java JDK version 15.x`. Ko IntelliJ naloži vse potrebne elemente zaženemo program, ki se nahaja v `./src/main/kotlin/Main.kt`, s pomočjo zelene puščice (run) desno zgoraj, ali v programu zraven `main()` funkcije.
+
+Rezultat programa se prikaže v konzoli. Dodatno testiranje nad podatki je možno z orodjem [GeoJSON.io](https://geojson.io/#map=2/20.0/0.0), ki vrnjene podatke prikaže na svetovnem zemljevidu.
