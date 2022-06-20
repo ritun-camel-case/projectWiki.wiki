@@ -30,7 +30,7 @@ Zaradi obsežnosti in spreminjajočega se okolja, povezanega z izdelavo projekta
 
 # 2. Opis projekta
 
-# 2.1 Namen projekta
+## 2.1 Namen projekta
 Namen projekta ekipe camel_case je na čim boljši način pridobiti, analizirati in prikazati podatke o onesnaženosti zraka v Mariboru in njegovi širši okolici. Pridobljene podatke želimo povezati tudi z ostalimi javno dostopnimi podatki o vremenu, prometu, ter splošni onesnaženosti, ter prikazati njihove povezave in medsebojne učinke. Vse podatke želimo tudi jasno prikazati na uporabniku prijazni in uporabni spletni strani, ter jim tako izboljšati življenski standard.
 
 ## 2.2 Uporabniki in potrebe
@@ -54,12 +54,30 @@ Implementirani deli projekta so, kot opisano v točki 1.5, v veliki meri odvisni
 * Druga odvisnot od orodja MongoDB Atlas, ki nam zatotavlja implementacijo podatkovne baze
 * Tretja odvisnost od orodja Heroku, ki nam zagotavlja gostovanje spletne strani
 
-# 3. System Features and Requirements
 
-## 3.1 Functional Requirements
+# 3. Sistemske funkcije in zahteve
 
-## 3.2 External Interface Requirements
+## 3.1 Funkcionalne zahteve
+Projekt bo vseboval več ključnih funkcionalnih zahtev:
+* Spletna stran za lažji vpogled in delo z elementi projekta
+* Prikaz vseh podatkov s pomočjo grafikonov
+* Prikaz podatkov na različnih zemljevidih za lažjo predstavo
+* Varno pošiljanje vseh informacij
+* Prijavo in portal za administratorje
+* Grafični program za nadzor in generiranje podatkov
+* Jezik za definicijo elementov in merilnih naprav
+* Program za pretvorbo elementov v GeoJSON
 
-## 3.3 System Features
+## 3.2 Zahteve za zunanji vmesnik
+Funkcionalnosti implementirane v našem projektu bodo povezane z različnimi aplikacijami. Spletna stran bo uporabljala API storitev za pridobivanje trenutnih podatkov in njihovo analizo ter prikaz. Program, z grafičnim vmesnikom, za pridobivanje podatkov s spleta, bo preko spletne storitve dostopal do podatkovne baze, kamor bo shranjeval podatke. Domensko specifični jezik pa bo uporabljal svoj program za generacijo elementov in njihov prikaz v storitvi GeoJSON.
 
-## 3.4 Nonfunctional Requirements
+## 3.3 Značilnosti sistema
+Funkcionalnosti ključne za delovanje našega sistema:
+* API storitev
+* Delovanje programa in interpreterja za pridobivanje podatkov s spleta
+* Grafi in zemljevidi za prikaz podatkov
+
+## 3.4 Nefunkcionalne zahteve
+Poleg funkcionalnih pa delovanje našega sistema izboljšajo še naslednje nefunkcionalne zahteve:
+* Delovanje generatorja podatkov
+* Delovanje administratorskega portala za urejanje nastavitev spletne strani
