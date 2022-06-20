@@ -3,6 +3,7 @@ Dokumentacija predstavlja projekt, ki je nastal v okviru projekta v 2. letniku p
 
 # Organizacija dokumentacije
 Vsi deli dokumentacije so za lažjo berljivost in organiziranost razdeljeni po sekcijah, ki so navedene spodaj.
+* [Domov](https://github.com/ritun-camel-case/projectWiki/wiki)
 * Projektne specifikacije
 * Navodila za namestitev in prijavo v sistem
 * Ključni primeri uporabe
