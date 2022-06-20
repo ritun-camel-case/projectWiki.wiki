@@ -4,9 +4,9 @@ Dokumentacija predstavlja projekt, ki je nastal v okviru projekta v 2. letniku p
 # Organizacija dokumentacije
 Vsi deli dokumentacije so za lažjo berljivost in organiziranost razdeljeni po sekcijah, ki so navedene spodaj.
 * [Domov](https://github.com/ritun-camel-case/projectWiki/wiki)
-* [Projektne specifikacije](https://github.com/ritun-camel-case/projectWiki/wiki/Projektne-specifikacije)
-* [Navodila za namestitev in prijavo v sistem](https://github.com/ritun-camel-case/projectWiki/wiki/Navodila-za-namestitev-in-prijavo-v-sistem)
-* [Ključni primeri uporabe](https://github.com/ritun-camel-case/projectWiki/wiki/Klju%C4%8Dni-primeri-uporabe)
+* [Projektne specifikacije](https://github.com/ritun-camel-case/projectWiki/wiki/1.-Projektne-specifikacije)
+* [Navodila za namestitev in prijavo v sistem](https://github.com/ritun-camel-case/projectWiki/wiki/2.-Navodila-za-namestitev-in-prijavo-v-sistem)
+* [Ključni primeri uporabe](https://github.com/ritun-camel-case/projectWiki/wiki/3.-Klju%C4%8Dni-primeri-uporabe)
 * [Dokumentacija izvedenih lastnosti]()
 
 # Avtorji projekta
